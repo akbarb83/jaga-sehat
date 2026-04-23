@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jaga Sehat</string>
+    <string name="app_subtitle">Pelacak kebiasaan sehat dengan dorongan sosial yang sederhana dan konsisten.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_meals">Makanan</string>
+    <string name="nav_drinks">Minuman</string>
+    <string name="nav_exercise">Olahraga</string>
+    <string name="nav_community">Komunitas</string>
+    <string name="dashboard_title">Ringkasan Hari Ini</string>
+    <string name="profile_title">Profil Kesehatan</string>
+    <string name="meals_title">Makanan Saya</string>
+    <string name="drinks_title">Minuman Saya</string>
+    <string name="exercise_title">Olahraga Saya</string>
+    <string name="community_title">Cari Teman dan Feed</string>
+    <string name="community_hint">Posting yang kamu bagikan akan muncul di sini bersama update teman-temanmu.</string>
+    <string name="program_label">Pilih Program Kesehatan</string>
+    <string name="save_program">Simpan Program</string>
+    <string name="set_water_reminder">Atur Pengingat Air Putih</string>
+    <string name="set_exercise_reminder">Atur Pengingat Olahraga</string>
+    <string name="set_snack_reminder">Atur Pengingat Camilan Sehat</string>
+    <string name="habit_actions_title">Quick Habit Check-in</string>
+    <string name="complete_water">Saya sudah minum</string>
+    <string name="complete_snack">Saya sudah ngemil sehat</string>
+    <string name="complete_exercise_habit">Saya sudah olahraga hari ini</string>
+    <string name="hint_name">Nama lengkap</string>
+    <string name="hint_gender">Jenis kelamin</string>
+    <string name="hint_height">Tinggi badan (cm)</string>
+    <string name="hint_weight">Berat badan (kg)</string>
+    <string name="hint_dob">Tanggal lahir (YYYY-MM-DD)</string>
+    <string name="save_profile">Simpan Profil</string>
+    <string name="hint_meal_name">Nama makanan</string>
+    <string name="hint_drink_name">Nama minuman</string>
+    <string name="hint_calories">Kalori</string>
+    <string name="share_to_feed">Bagikan ke feed komunitas</string>
+    <string name="add_meal">Tambah Makanan</string>
+    <string name="add_drink">Tambah Minuman</string>
+    <string name="hint_exercise_name">Jenis olahraga</string>
+    <string name="hint_duration">Durasi (menit)</string>
+    <string name="hint_burned_calories">Kalori terbakar</string>
+    <string name="add_exercise">Tambah Olahraga</string>
+    <string name="hint_friend_name">Cari atau tambah nama teman</string>
+    <string name="add_friend">Tambah Teman</string>
+    <string name="notification_channel_name">Jaga Sehat Reminders</string>
+    <string name="notification_channel_description">Pengingat harian untuk kebiasaan sehat</string>
+</resources>
